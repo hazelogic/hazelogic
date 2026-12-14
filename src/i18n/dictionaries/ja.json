@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "title": "HAZELOGIC — 近日公開 | MitFloww の親会社",
+    "description": "HazeLogic はクリエイティブスタジオやフリーランス向けに精密なワークフロー基盤を開発する MitFloww の親会社です。",
+    "ogTitle": "HAZELOGIC — 近日公開",
+    "ogDescription": "HazeLogic — MitFloww の親会社。まもなく公開。"
+  },
+  "nav": {
+    "home": "ホーム",
+    "about": "概要",
+    "product": "製品",
+    "productTitle": "MitFloww を開く — 主要製品",
+    "suite": "スイート",
+    "notify": "通知",
+    "mitfloww": "MITFLOWW",
+    "openMenu": "メニューを開く",
+    "closeMenu": "メニューを閉じる",
+    "aboutFull": "HAZELOGIC について",
+    "mitflowwWorkspace": "MITFLOWW WORKSPACE",
+    "suiteFull": "製品スイート",
+    "visitMitfloww": "MITFLOWW.COM を開く",
+    "notifyMe": "公開通知を受け取る",
+    "mobileFooter": "HAZELOGIC — MITFLOWW の親会社"
+  },
+  "slides": {
+    "coming-soon": "近日公開",
+    "about": "HazeLogic",
+    "mitfloww": "MitFloww Workspace",
+    "roadmap": "製品スイート",
+    "access": "先行案内"
+  },
+  "hero": {
+    "headline": "近日公開",
+    "parentPrefix": "親会社 —",
+    "parentProduct": "MITFLOWW",
+    "notifyCta": "通知登録",
+    "learnCta": "詳細"
+  },
+  "about": {
+    "eyebrow": "親スタジオ",
+    "title": "HAZELOGIC",
+    "bodyBefore": "HazeLogic は MitFloww エコシステムを開発する独立系ソフトウェアスタジオです。制作、クライアント協業、採用に秩序をもたらす静かなツールを設計しています。本サイトの公開に先立ち、",
+    "bodyLink": "MitFloww Workspace",
+    "bodyAfter": " は現在ご利用いただけます。",
+    "exploreSuite": "スイートを見る",
+    "visitDomain": "MITFLOWW.COM"
+  },
+  "mitfloww": {
+    "eyebrow": "主力プラットフォーム",
+    "title": "MITFLOWW WORKSPACE",
+    "subtitle": "納品前に報酬を確定 — 統制されたクライアントワークフロー",
+    "primaryCta": "MITFLOWW.COM へ移動",
+    "secondaryCta": "全スイート",
+    "highlights": [
+      {
+        "tag": "プレビュー",
+        "title": "保護された確認共有",
+        "description": "元データを公開せずに透かし入りの制作プレビューと確認マイルストーンを共有します。"
+      },
+      {
+        "tag": "修正管理",
+        "title": "明確な修正回数制限",
+        "description": "クライアントからのフィードバックを一つのポータルに整理し、仕様膨張を防ぎます。"
+      },
+      {
+        "tag": "納品",
+        "title": "決済連動アンロック",
+        "description": "最終ファイルは保護され、お支払いの確認と同時に自動でダウンロードが解放されます。"
+      }
+    ]
+  },
+  "suite": {
+    "eyebrow": "HAZELOGIC エコシステム",
+    "title": "MITFLOWW スイート",
+    "statuses": {
+      "live": "公開中",
+      "inProgress": "開発中",
+      "comingSoon": "近日公開"
+    },
+    "items": [
+      {
+        "category": "納品プラットフォーム",
+        "name": "MitFloww Workspace",
+        "statusKey": "live",
+        "summary": "クリエイティブスタジオ向けの成果物共有、修正管理、請求、決済連動納品プラットフォーム。"
+      },
+      {
+        "category": "コミュニケーション",
+        "name": "MitFloww Chats",
+        "statusKey": "inProgress",
+        "summary": "成果物・承認・マイルストーンに直接紐づくスタジオとクライアント間のスレッド会話。"
+      },
+      {
+        "category": "人材評価",
+        "name": "MitFloww Hire & Assess",
+        "statusKey": "comingSoon",
+        "summary": "実務に即した技術・クリエイティブ評価で確かなスキルを持つ人材とチームを結びます。"
+      }
+    ]
+  },
+  "access": {
+    "eyebrow": "限定案内",
+    "title": "先行アクセス",
+    "descriptionBefore": "HazeLogic の公開通知を受け取るにはメールアドレスをご登録ください。MitFloww Workspace は今すぐ ",
+    "descriptionAfter": " からご利用いただけます。",
+    "placeholder": "YOU@STUDIO.COM",
+    "submit": "通知登録",
+    "invalidEmail": "有効なメールアドレスを入力してください。",
+    "registeredPrefix": "",
+    "registeredSuffix": " を HazeLogic の公開通知に登録しました。",
+    "openDomain": "MITFLOWW.COM を開く"
+  },
+  "modal": {
+    "eyebrow": "限定リリース",
+    "titleDefault": "公開通知を受け取る",
+    "titleSubmitted": "登録が完了しました",
+    "closeLabel": "通知モーダルを閉じる",
+    "descriptionBefore": "HazeLogic の次回リリース時に一度だけお知らせします。公開までは MitFloww Workspace（",
+    "descriptionAfter": "）をご利用ください。",
+    "placeholder": "NAME@STUDIO.COM",
+    "invalidEmail": "有効なメールアドレスをご入力ください。",
+    "submit": "先行案内を申し込む",
+    "exploreMitfloww": "MITFLOWW を見る",
+    "done": "閉じる",
+    "confirmedBefore": "",
+    "confirmedAfter": " を HazeLogic の公開通知に登録しました。MitFloww Workspace はすでに稼働中です。"
+  },
+  "chrome": {
+    "nextSectionPrefix": "次のセクション",
+    "websiteLabel": "MitFloww Workspace",
+    "githubLabel": "HazeLogic GitHub",
+    "notifyLabel": "通知登録",
+    "regionLabel": "言語切り替え"
+  }
+}
+

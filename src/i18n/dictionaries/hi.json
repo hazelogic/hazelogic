@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "title": "HAZELOGIC — जल्द आ रहा है | MitFloww की मूल कंपनी",
+    "description": "HazeLogic, MitFloww की मूल कंपनी है जो क्रिएटिव स्टूडियो और फ्रीलांसरों के लिए सटीक सॉफ़्टवेयर और नियंत्रित वर्कफ़्लो बनाती है।",
+    "ogTitle": "HAZELOGIC — जल्द आ रहा है",
+    "ogDescription": "HazeLogic — MitFloww की मूल कंपनी। जल्द लॉन्च हो रहा है।"
+  },
+  "nav": {
+    "home": "होम",
+    "about": "परिचय",
+    "product": "उत्पाद",
+    "productTitle": "MitFloww पर जाएं — प्रमुख उत्पाद",
+    "suite": "सूट",
+    "notify": "सूचना",
+    "mitfloww": "MITFLOWW",
+    "openMenu": "मेनू खोलें",
+    "closeMenu": "मेनू बंद करें",
+    "aboutFull": "HAZELOGIC के बारे में",
+    "mitflowwWorkspace": "MITFLOWW WORKSPACE",
+    "suiteFull": "प्रोडक्ट सूट",
+    "visitMitfloww": "MITFLOWW.COM खोलें",
+    "notifyMe": "मुझे सूचित करें",
+    "mobileFooter": "HAZELOGIC — MITFLOWW की मूल कंपनी"
+  },
+  "slides": {
+    "coming-soon": "जल्द आ रहा है",
+    "about": "HazeLogic",
+    "mitfloww": "MitFloww Workspace",
+    "roadmap": "प्रोडक्ट सूट",
+    "access": "अर्ली एक्सेस"
+  },
+  "hero": {
+    "headline": "जल्द आ रहा है",
+    "parentPrefix": "मूल कंपनी —",
+    "parentProduct": "MITFLOWW",
+    "notifyCta": "सूचित करें",
+    "learnCta": "जानें"
+  },
+  "about": {
+    "eyebrow": "पैरेंट स्टूडियो",
+    "title": "HAZELOGIC",
+    "bodyBefore": "HazeLogic एक स्वतंत्र सॉफ़्टवेयर स्टूडियो है जो MitFloww इकोसिस्टम का निर्माण करता है — रचनात्मक कार्य, क्लाइंट सहयोग और हायरिंग को व्यवस्थित करने वाले शांत व सटीक टूल। जब तक हमारा मुख्य स्टूडियो लॉन्च की तैयारी में है, ",
+    "bodyLink": "MitFloww Workspace",
+    "bodyAfter": " आज लाइव है।",
+    "exploreSuite": "सूट देखें",
+    "visitDomain": "MITFLOWW.COM"
+  },
+  "mitfloww": {
+    "eyebrow": "प्रमुख प्लेटफ़ॉर्म",
+    "title": "MITFLOWW WORKSPACE",
+    "subtitle": "डिलीवरी से पहले भुगतान पाएं — नियंत्रित क्लाइंट वर्कफ़्लो",
+    "primaryCta": "MITFLOWW.COM पर जाएं",
+    "secondaryCta": "पूरा सूट",
+    "highlights": [
+      {
+        "tag": "प्रीव्यू",
+        "title": "नियंत्रित प्रीव्यू",
+        "description": "कच्ची सोर्स फ़ाइलें साझा किए बिना वॉटरमार्क किए गए डिलीवरेबल्स और माइलस्टोन दिखाएं।"
+      },
+      {
+        "tag": "संशोधन",
+        "title": "सीमित रिवीज़न",
+        "description": "अनावश्यक बदलावों से बचने के लिए क्लाइंट फ़ीडबैक को एक ही स्पष्ट पोर्टल में रखें।"
+      },
+      {
+        "tag": "हैंडऑफ़",
+        "title": "भुगतान-लॉक डिलीवरी",
+        "description": "अंतिम फ़ाइलें सुरक्षित रहती हैं और क्लाइंट भुगतान पूरा होते ही स्वतः अनलॉक हो जाती हैं।"
+      }
+    ]
+  },
+  "suite": {
+    "eyebrow": "HAZELOGIC इकोसिस्टम",
+    "title": "MITFLOWW सूट",
+    "statuses": {
+      "live": "लाइव",
+      "inProgress": "निर्माणाधीन",
+      "comingSoon": "जल्द आ रहा है"
+    },
+    "items": [
+      {
+        "category": "डिलीवरी प्लेटफ़ॉर्म",
+        "name": "MitFloww Workspace",
+        "statusKey": "live",
+        "summary": "फ्रीलांसरों और क्रिएटिव स्टूडियो के लिए क्लाइंट डिलीवरी, रिवीज़न नियंत्रण, इनवॉइसिंग और भुगतान-लॉक हैंडऑफ़।"
+      },
+      {
+        "category": "संचार",
+        "name": "MitFloww Chats",
+        "statusKey": "inProgress",
+        "summary": "डिलीवरेबल्स, स्वीकृतियों और प्रोजेक्ट माइलस्टोन से सीधे जुड़ा स्टूडियो व क्लाइंट संवाद।"
+      },
+      {
+        "category": "टैलेंट चयन",
+        "name": "MitFloww Hire & Assess",
+        "statusKey": "comingSoon",
+        "summary": "टीमों को प्रमाणित क्रिएटिव और तकनीकी प्रतिभा से जोड़ने के लिए व्यावहारिक कौशल मूल्यांकन।"
+      }
+    ]
+  },
+  "access": {
+    "eyebrow": "निजी आमंत्रण",
+    "title": "अर्ली एक्सेस",
+    "descriptionBefore": "HazeLogic लॉन्च अपडेट्स के लिए अपना ईमेल दर्ज करें, या आज ही MitFloww Workspace खोलें: ",
+    "descriptionAfter": "।",
+    "placeholder": "YOU@STUDIO.COM",
+    "submit": "सूचित करें",
+    "invalidEmail": "कृपया मान्य ईमेल पता दर्ज करें।",
+    "registeredPrefix": "",
+    "registeredSuffix": " HazeLogic अपडेट्स के लिए पंजीकृत हो गया है।",
+    "openDomain": "MITFLOWW.COM खोलें"
+  },
+  "modal": {
+    "eyebrow": "निजी रिलीज़",
+    "titleDefault": "अपडेट प्राप्त करें",
+    "titleSubmitted": "आप सूची में जुड़ चुके हैं",
+    "closeLabel": "सूचना विंडो बंद करें",
+    "descriptionBefore": "HazeLogic की अगली रिलीज़ की एकल सूचना प्राप्त करें। इस बीच, MitFloww Workspace आज़माएं: ",
+    "descriptionAfter": "।",
+    "placeholder": "NAME@STUDIO.COM",
+    "invalidEmail": "कृपया सही ईमेल पता दर्ज करें।",
+    "submit": "एक्सेस का अनुरोध करें",
+    "exploreMitfloww": "MITFLOWW देखें",
+    "done": "पूर्ण",
+    "confirmedBefore": "हमने ",
+    "confirmedAfter": " को HazeLogic लॉन्च अपडेट्स के लिए जोड़ लिया है। MitFloww Workspace पहले से लाइव है।"
+  },
+  "chrome": {
+    "nextSectionPrefix": "अगला भाग",
+    "websiteLabel": "MitFloww Workspace",
+    "githubLabel": "GitHub पर HazeLogic",
+    "notifyLabel": "सूचित करें",
+    "regionLabel": "भाषा चुनें"
+  }
+}
+

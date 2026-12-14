@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "title": "HAZELOGIC — Bientôt Disponible | Maison mère de MitFloww",
+    "description": "HazeLogic est la maison mère de MitFloww, concevant des outils logiciels calmes et des flux de travail maîtrisés pour les studios.",
+    "ogTitle": "HAZELOGIC — Bientôt Disponible",
+    "ogDescription": "HazeLogic — Maison mère de MitFloww. Lancement prochain."
+  },
+  "nav": {
+    "home": "ACCUEIL",
+    "about": "À PROPOS",
+    "product": "PRODUIT",
+    "productTitle": "Visiter MitFloww — Produit phare",
+    "suite": "SUITE",
+    "notify": "ALERTE",
+    "mitfloww": "MITFLOWW",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "aboutFull": "À PROPOS DE HAZELOGIC",
+    "mitflowwWorkspace": "MITFLOWW WORKSPACE",
+    "suiteFull": "SUITE PRODUIT",
+    "visitMitfloww": "ALLER SUR MITFLOWW.COM",
+    "notifyMe": "M'ALERTER",
+    "mobileFooter": "HAZELOGIC — MAISON MÈRE DE MITFLOWW"
+  },
+  "slides": {
+    "coming-soon": "Bientôt",
+    "about": "HazeLogic",
+    "mitfloww": "MitFloww Workspace",
+    "roadmap": "Suite Produit",
+    "access": "Accès Anticipé"
+  },
+  "hero": {
+    "headline": "BIENTÔT",
+    "parentPrefix": "MAISON MÈRE DE",
+    "parentProduct": "MITFLOWW",
+    "notifyCta": "ALERTER",
+    "learnCta": "DÉCOUVRIR"
+  },
+  "about": {
+    "eyebrow": "STUDIO PARENT",
+    "title": "HAZELOGIC",
+    "bodyBefore": "HazeLogic est le studio logiciel indépendant derrière l'écosystème MitFloww — créant des outils sobres et précis pour structurer la création, la collaboration client et le recrutement. En attendant le lancement complet, ",
+    "bodyLink": "MitFloww Workspace",
+    "bodyAfter": " est déjà ouvert.",
+    "exploreSuite": "VOIR LA SUITE",
+    "visitDomain": "MITFLOWW.COM"
+  },
+  "mitfloww": {
+    "eyebrow": "PLATEFORME PHARE",
+    "title": "MITFLOWW WORKSPACE",
+    "subtitle": "SOYEZ PAYÉ AVANT DE LIVRER — FLUX CLIENT MAÎTRISÉ",
+    "primaryCta": "OUVRIR MITFLOWW.COM",
+    "secondaryCta": "TOUTE LA SUITE",
+    "highlights": [
+      {
+        "tag": "APERÇUS",
+        "title": "Aperçus Protégés",
+        "description": "Partagez des livrables filigranés et des étapes de validation sans exposer vos fichiers sources."
+      },
+      {
+        "tag": "RÉVISIONS",
+        "title": "Révisions Encadrées",
+        "description": "Centralisez les retours clients dans un portail clair pour éviter toute dérive de périmètre."
+      },
+      {
+        "tag": "LIVRAISON",
+        "title": "Remise Après Paiement",
+        "description": "Les fichiers finaux restent verrouillés et se débloquent automatiquement dès le règlement."
+      }
+    ]
+  },
+  "suite": {
+    "eyebrow": "ÉCOSYSTÈME HAZELOGIC",
+    "title": "LA SUITE MITFLOWW",
+    "statuses": {
+      "live": "EN LIGNE",
+      "inProgress": "EN COURS",
+      "comingSoon": "BIENTÔT"
+    },
+    "items": [
+      {
+        "category": "PLATEFORME DE LIVRAISON",
+        "name": "MitFloww Workspace",
+        "statusKey": "live",
+        "summary": "Livraison protégée, révisions cadrées, facturation et remise conditionnée au paiement pour studios et indépendants."
+      },
+      {
+        "category": "COMMUNICATION",
+        "name": "MitFloww Chats",
+        "statusKey": "inProgress",
+        "summary": "Messagerie studio et client organisée par fils, reliée directement aux livrables et validations."
+      },
+      {
+        "category": "RECRUTEMENT & TESTS",
+        "name": "MitFloww Hire & Assess",
+        "statusKey": "comingSoon",
+        "summary": "Évaluations pratiques techniques et créatives pour qualifier les talents avant le démarrage."
+      }
+    ]
+  },
+  "access": {
+    "eyebrow": "INVITATION PRIVÉE",
+    "title": "ACCÈS ANTICIPÉ",
+    "descriptionBefore": "Laissez votre adresse e-mail pour suivre l'ouverture de HazeLogic, ou accédez à MitFloww Workspace sur ",
+    "descriptionAfter": ".",
+    "placeholder": "VOUS@STUDIO.COM",
+    "submit": "M'ALERTER",
+    "invalidEmail": "Veuillez saisir une adresse e-mail valide.",
+    "registeredPrefix": "Adresse ",
+    "registeredSuffix": " enregistrée pour HazeLogic.",
+    "openDomain": "OUVRIR MITFLOWW.COM"
+  },
+  "modal": {
+    "eyebrow": "ACCÈS PRIVÉ",
+    "titleDefault": "ÊTRE INFORMÉ",
+    "titleSubmitted": "VOUS ÊTES INSCRIT",
+    "closeLabel": "Fermer la fenêtre de notification",
+    "descriptionBefore": "Recevez un message unique lors du lancement officiel de HazeLogic. D'ici là, essayez MitFloww Workspace sur ",
+    "descriptionAfter": ".",
+    "placeholder": "NOM@STUDIO.COM",
+    "invalidEmail": "Veuillez entrer une adresse e-mail valide.",
+    "submit": "DEMANDER L'ACCÈS",
+    "exploreMitfloww": "DÉCOUVRIR MITFLOWW",
+    "done": "TERMINER",
+    "confirmedBefore": "Nous avons enregistré ",
+    "confirmedAfter": " pour les actualités HazeLogic. En attendant le lancement, MitFloww Workspace est déjà actif."
+  },
+  "chrome": {
+    "nextSectionPrefix": "Section suivante",
+    "websiteLabel": "MitFloww Workspace",
+    "githubLabel": "HazeLogic sur GitHub",
+    "notifyLabel": "M'alerter",
+    "regionLabel": "Sélecteur de langue"
+  }
+}
+

@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "title": "HAZELOGIC — ഉടൻ വരുന്നു | MitFloww മാതൃകമ്പനി",
+    "description": "ക്രിയേറ്റീവ് സ്റ്റുഡിയോകൾക്കും ഫ്രീലാൻസർമാർക്കുമായി കൃത്യമായ സോഫ്റ്റ്‌വെയറും നിയന്ത്രിത വർക്ക്ഫ്ലോ അടിസ്ഥാന സൗകര്യവും നിർമ്മിക്കുന്ന MitFloww-ന്റെ മാതൃകമ്പനിയാണ് HazeLogic.",
+    "ogTitle": "HAZELOGIC — ഉടൻ വരുന്നു",
+    "ogDescription": "HazeLogic — MitFloww-ന്റെ മാതൃകമ്പനി. ഉടൻ വരുന്നു."
+  },
+  "nav": {
+    "home": "ഹോം",
+    "about": "ഞങ്ങളെക്കുറിച്ച്",
+    "product": "ഉൽപ്പന്നം",
+    "productTitle": "MitFloww സന്ദർശിക്കുക — പ്രധാന ഉൽപ്പന്നം",
+    "suite": "സ്യൂട്ട്",
+    "notify": "അറിയിപ്പ്",
+    "mitfloww": "MITFLOWW",
+    "openMenu": "മെനു തുറക്കുക",
+    "closeMenu": "മെനു അടയ്ക്കുക",
+    "aboutFull": "HAZELOGIC-നെ കുറിച്ച്",
+    "mitflowwWorkspace": "MITFLOWW WORKSPACE",
+    "suiteFull": "പ്രൊഡക്റ്റ് സ്യൂട്ട്",
+    "visitMitfloww": "MITFLOWW.COM തുറക്കുക",
+    "notifyMe": "എന്നെ അറിയിക്കുക",
+    "mobileFooter": "HAZELOGIC — MITFLOWW മാതൃകമ്പനി"
+  },
+  "slides": {
+    "coming-soon": "ഉടൻ വരുന്നു",
+    "about": "HazeLogic",
+    "mitfloww": "MitFloww Workspace",
+    "roadmap": "പ്രൊഡക്റ്റ് സ്യൂട്ട്",
+    "access": "നേരത്തെയുള്ള പ്രവേശനം"
+  },
+  "hero": {
+    "headline": "ഉടൻ വരുന്നു",
+    "parentPrefix": "മാതൃകമ്പനി —",
+    "parentProduct": "MITFLOWW",
+    "notifyCta": "അറിയിക്കുക",
+    "learnCta": "കൂടുതൽ അറിയുക"
+  },
+  "about": {
+    "eyebrow": "മാതൃ സ്റ്റുഡിയോ",
+    "title": "HAZELOGIC",
+    "bodyBefore": "ക്രിയേറ്റീവ് ജോലികൾ, ക്ലയന്റ് സഹകരണം, നിയമനം എന്നിവയ്ക്ക് വ്യക്തത നൽകുന്ന ശാന്തവും കൃത്യവുമായ ടൂളുകൾ രൂപകൽപ്പന ചെയ്യുന്ന MitFloww ഇക്കോസിസ്റ്റത്തിന് പിന്നിലെ സ്വതന്ത്ര സോഫ്റ്റ്‌വെയർ സ്റ്റുഡിയോയാണ് HazeLogic. ഞങ്ങളുടെ പ്രധാന സ്റ്റുഡിയോ സൈറ്റ് പുറത്തിറങ്ങാൻ ഒരുങ്ങുമ്പോൾ തന്നെ, ",
+    "bodyLink": "MitFloww Workspace",
+    "bodyAfter": " ഇപ്പോൾ ലഭ്യമാണ്.",
+    "exploreSuite": "സ്യൂട്ട് കാണുക",
+    "visitDomain": "MITFLOWW.COM"
+  },
+  "mitfloww": {
+    "eyebrow": "പ്രധാന പ്ലാറ്റ്‌ഫോം",
+    "title": "MITFLOWW WORKSPACE",
+    "subtitle": "കൈമാറ്റത്തിന് മുമ്പ് പ്രതിഫലം നേടൂ — നിയന്ത്രിത ക്ലയന്റ് വർക്ക്ഫ്ലോ",
+    "primaryCta": "MITFLOWW.COM-ലേക്ക് പോകുക",
+    "secondaryCta": "മുഴുവൻ സ്യൂട്ട്",
+    "highlights": [
+      {
+        "tag": "പ്രിവ്യൂകൾ",
+        "title": "നിയന്ത്രിത പ്രിവ്യൂകൾ",
+        "description": "അടിസ്ഥാന സോഴ്സ് ഫയലുകൾ പങ്കിടാതെ തന്നെ വാട്ടർമാർക്ക് ചെയ്ത പ്രിവ്യൂകളും നാഴികക്കല്ലുകളും കാണിക്കാം."
+      },
+      {
+        "tag": "തിരുത്തലുകൾ",
+        "title": "പരിമിതമായ റിവിഷനുകൾ",
+        "description": "അധിക ജോലിഭാരം ഒഴിവാക്കാൻ ക്ലയന്റ് അഭിപ്രായങ്ങൾ ഒറ്റ പോർട്ടലിൽ ക്രമീകരിക്കാം."
+      },
+      {
+        "tag": "കൈമാറ്റം",
+        "title": "പേയ്‌മെന്റ്-ലോക്ക് ഡെലിവറി",
+        "description": "അന്തിമ ഫയലുകൾ സുരക്ഷിതമായിരിക്കും; ക്ലയന്റ് പേയ്‌മെന്റ് പൂർത്തിയാകുമ്പോൾ സ്വയം തുറക്കും."
+      }
+    ]
+  },
+  "suite": {
+    "eyebrow": "HAZELOGIC ഇക്കോസിസ്റ്റം",
+    "title": "MITFLOWW സ്യൂട്ട്",
+    "statuses": {
+      "live": "ലൈവ്",
+      "inProgress": "നിർമ്മാണത്തിൽ",
+      "comingSoon": "ഉടൻ വരുന്നു"
+    },
+    "items": [
+      {
+        "category": "ഡെലിവറി പ്ലാറ്റ്‌ഫോം",
+        "name": "MitFloww Workspace",
+        "statusKey": "live",
+        "summary": "ഫ്രീലാൻസർമാർക്കും ക്രിയേറ്റീവ് സ്റ്റുഡിയോകൾക്കുമുള്ള ക്ലയന്റ് ഡെലിവറി, റിവിഷൻ നിയന്ത്രണം, ഇൻവോയ്സിംഗ്, പേയ്‌മെന്റ്-ലോക്ക് കൈമാറ്റം."
+      },
+      {
+        "category": "ആശയവിനിമയം",
+        "name": "MitFloww Chats",
+        "statusKey": "inProgress",
+        "summary": "ഡെലിവറബിളുകൾ, അംഗീകാരങ്ങൾ, പ്രോജക്ട് ഘട്ടങ്ങൾ എന്നിവയുമായി നേരിട്ട് ബന്ധിപ്പിച്ച സ്റ്റുഡിയോ-ക്ലയന്റ് സന്ദേശമയയ്ക്കൽ."
+      },
+      {
+        "category": "ടാലന്റ് തിരഞ്ഞെടുപ്പ്",
+        "name": "MitFloww Hire & Assess",
+        "statusKey": "comingSoon",
+        "summary": "തെളിയിക്കപ്പെട്ട ക്രിയേറ്റീവ്, ടെക്നിക്കൽ പ്രതിഭകളെ ടീമുകളുമായി ബന്ധിപ്പിക്കുന്ന പ്രായോഗിക നൈപുണ്യ വിലയിരുത്തലുകൾ."
+      }
+    ]
+  },
+  "access": {
+    "eyebrow": "സ്വകാര്യ ക്ഷണം",
+    "title": "നേരത്തെയുള്ള പ്രവേശനം",
+    "descriptionBefore": "HazeLogic ലോഞ്ച് അറിയിപ്പുകൾക്കായി നിങ്ങളുടെ ഇമെയിൽ നൽകുക, അല്ലെങ്കിൽ ഇന്ന് തന്നെ MitFloww Workspace തുറക്കുക: ",
+    "descriptionAfter": ".",
+    "placeholder": "YOU@STUDIO.COM",
+    "submit": "അറിയിക്കുക",
+    "invalidEmail": "സാധുവായ ഇമെയിൽ വിലാസം നൽകുക.",
+    "registeredPrefix": "",
+    "registeredSuffix": " HazeLogic അപ്‌ഡേറ്റുകൾക്കായി രജിസ്റ്റർ ചെയ്തു.",
+    "openDomain": "MITFLOWW.COM തുറക്കുക"
+  },
+  "modal": {
+    "eyebrow": "സ്വകാര്യ റിലീസ്",
+    "titleDefault": "അറിയിപ്പ് നേടുക",
+    "titleSubmitted": "നിങ്ങൾ പട്ടികയിലുണ്ട്",
+    "closeLabel": "അറിയിപ്പ് വിൻഡോ അടയ്ക്കുക",
+    "descriptionBefore": "HazeLogic അടുത്ത പതിപ്പ് പുറത്തിറക്കുമ്പോൾ ഒറ്റ അറിയിപ്പ് ലഭിക്കും. അതിനിടയിൽ MitFloww Workspace പരീക്ഷിക്കാം: ",
+    "descriptionAfter": ".",
+    "placeholder": "NAME@STUDIO.COM",
+    "invalidEmail": "ദയവായി സാധുവായ ഇമെയിൽ വിലാസം നൽകുക.",
+    "submit": "പ്രവേശനം അഭ്യർത്ഥിക്കുക",
+    "exploreMitfloww": "MITFLOWW കാണുക",
+    "done": "പൂർത്തിയായി",
+    "confirmedBefore": "HazeLogic ലോഞ്ച് വിവരങ്ങൾക്കായി ",
+    "confirmedAfter": " രജിസ്റ്റർ ചെയ്തിട്ടുണ്ട്. MitFloww Workspace ഇപ്പോൾ തന്നെ ലൈവാണ്."
+  },
+  "chrome": {
+    "nextSectionPrefix": "അടുത്ത വിഭാഗം",
+    "websiteLabel": "MitFloww Workspace",
+    "githubLabel": "GitHub-ൽ HazeLogic",
+    "notifyLabel": "അറിയിപ്പ് നേടുക",
+    "regionLabel": "ഭാഷ തിരഞ്ഞെടുക്കുക"
+  }
+}
+
